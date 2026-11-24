@@ -1,5 +1,10 @@
 # Gear mounting analysis
 
+## Interactive results dashboard
+
+Open [results_site/index.html](results_site/index.html) in a browser after cloning or downloading the repository. The dashboard includes an animated mounting viewer, phase heatmaps, CAD comparison, compliance envelopes and backlash sensitivity. It uses embedded archived display data and requires no Python installation or external libraries. GitHub's file viewer shows source, not the rendered page. No public GitHub Pages deployment is configured.
+
+
 Preliminary geometric feasibility study of off-axis mounting of two identical 36-tooth spur gears, using ideal involute profiles and a planar section of a supplied MISUMI CAD STL (GEFBG0.5-36-2-10-W7-H14).
 
 ## Assumptions
